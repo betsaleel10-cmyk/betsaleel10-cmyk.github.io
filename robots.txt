@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://betsaleel10-cmyk.github.io/sitemap.xml

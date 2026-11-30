@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Boris LATH · Technico-Commercial &amp; Passionné de données · Portfolio</title>
+  <meta name="description" content="Portfolio de Boris LATH, Technico-Commercial basé à Abidjan. 7 projets publiés (SQL, Power BI, Python, R, Excel) : du besoin client au tableau de bord. Appelez ou écrivez directement.">
+  <link rel="canonical" href="https://betsaleel10-cmyk.github.io/">
+  <meta name="theme-color" content="#F4F7F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E1719" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:url" content="https://betsaleel10-cmyk.github.io/">
+  <meta property="og:title" content="Boris LATH · Passionné de Data">
+  <meta property="og:description" content="Du besoin client au tableau de bord : 7 projets publiés en SQL, Power BI, Python, R et Excel.">
+  <meta property="og:image" content="https://betsaleel10-cmyk.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Boris LATH, Passionné de Data, portfolio">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Boris LATH · Passionné de Data">
+  <meta name="twitter:description" content="Du besoin client au tableau de bord : 7 projets publiés en SQL, Power BI, Python, R et Excel.">
+  <meta name="twitter:image" content="https://betsaleel10-cmyk.github.io/assets/og-image.png">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "LATH Gnagne Anselme Boris",
+    "alternateName": "Boris LATH",
+    "jobTitle": "Technico-Commercial & Passionné de données",
+    "url": "https://betsaleel10-cmyk.github.io/",
+    "image": "https://betsaleel10-cmyk.github.io/assets/photo-profil.webp",
+    "email": "mailto:betsaleel10@gmail.com",
+    "telephone": "+2250708171776",
+    "address": { "@type": "PostalAddress", "addressLocality": "Abidjan", "addressCountry": "CI" },
+    "knowsAbout": ["SQL", "Power BI", "DAX", "Power Query", "Python", "pandas", "Streamlit", "R", "Shiny", "Excel", "Git"],
+    "sameAs": [
+      "https://github.com/betsaleel10-cmyk",
+      "https://www.linkedin.com/in/gnagne-anselme-boris-lath-366a17108/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Icônes (sprite SVG) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/><path d="M11 13l9-9M15 4h5v5"/></g></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 8-4 4 4 4M17 8l4 4-4 4M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13M7.12 20.45H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></g></symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- 1. En-tête -->
+  <header class="site-header" id="haut">
+    <div class="container header-inner">
+      <a class="brand" href="#haut">
+        <span class="brand-name">Boris LATH</span>
+        <span class="brand-tag">Passionné de Data</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-principale">
+        <span class="menu-toggle-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Ouvrir le menu</span>
+      </button>
+      <nav class="site-nav" id="nav-principale" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#a-propos">À propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm" href="#contact">Me contacter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- 2. Hero -->
+    <section class="hero" aria-labelledby="hero-titre">
+      <div class="container hero-inner">
+        <div class="hero-top">
+          <img class="hero-photo" src="assets/photo-profil-240.webp" srcset="assets/photo-profil-240.webp 240w, assets/photo-profil.webp 400w" sizes="120px" width="120" height="120" alt="Portrait de Boris LATH" fetchpriority="high">
+          <p class="status"><span class="status-dot" aria-hidden="true"></span>Disponible · Abidjan / télétravail</p>
+        </div>
+        <h1 id="hero-titre" class="hero-name">LATH Gnagne Anselme Boris</h1>
+        <p class="hero-title">Technico-Commercial &amp; Passionné de données</p>
+        <p class="hero-pitch">Du besoin client au tableau de bord : je traduis les questions business en analyses fiables et en recommandations chiffrées.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:+2250708171776"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Appeler</a>
+          <a class="btn btn-secondary" href="mailto:betsaleel10@gmail.com?subject=Opportunit%C3%A9%20professionnelle"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Écrire un e-mail</a>
+          <a class="link-arrow" href="#projets">Voir mes projets<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <ul class="tool-row" aria-label="Outils principaux">
+          <li>SQL</li><li>Power BI</li><li>Python</li><li>R</li><li>Excel</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. Bandeau de preuves -->
+    <section class="proofs" aria-label="Chiffres clés">
+      <div class="container">
+        <ul class="proof-grid">
+          <li><strong class="num">7</strong><span>projets publiés</span></li>
+          <li><strong class="num">5</strong><span>démos en ligne</span></li>
+          <li><strong class="num">51</strong><span>mesures DAX</span></li>
+          <li><strong class="num">13</strong><span>non-conformités détectées dans un cas réel</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. Projets phares -->
+    <section class="section" id="projets" aria-labelledby="projets-titre">
+      <div class="container">
+        <p class="eyebrow">Projets phares</p>
+        <h2 id="projets-titre" class="section-title">Deux cas qui montrent ma façon de travailler</h2>
+
+        <!-- 3.1 Banque Awalé CI -->
+        <article class="featured reveal" id="projet-banque-awale">
+          <figure class="featured-media">
+            <img src="assets/projets/banque-awale-vue-ensemble.webp" width="1200" height="682" loading="lazy" decoding="async" alt="Page « Vue d'ensemble direction » du rapport Power BI Banque Awalé CI : indicateurs clés, évolution mensuelle de l'encours et classement des agences.">
+          </figure>
+          <div class="featured-body">
+            <p class="kicker">Banque · Power BI</p>
+            <h3 class="project-title">Banque Awalé CI : tableau de bord de direction</h3>
+            <dl class="case">
+              <div><dt>Problème</dt><dd>Une direction bancaire a besoin d'une vue unique sur son réseau d'agences, ses clients, ses produits et la qualité de service.</dd></div>
+              <div><dt>Ce que j'ai fait</dt><dd>J'ai construit un rapport de direction de 8 pages sur un modèle en étoile (34 relations). J'ai écrit 51 mesures DAX (comparaisons N vs N-1, cumul annuel), segmenté les clients par RFM, ajouté une page de détail par agence (drill-through) et publié une version web consultable sans Power BI.</dd></div>
+            </dl>
+            <ul class="metrics" aria-label="Résultats">
+              <li><strong class="num">8</strong><span>pages de rapport</span></li>
+              <li><strong class="num">34</strong><span>relations dans le modèle</span></li>
+              <li><strong class="num">51</strong><span>mesures DAX</span></li>
+            </ul>
+            <p class="data-note">Données : banque fictive, données synthétiques (~100 000 lignes, 24 feuilles Excel).</p>
+            <ul class="badges" aria-label="Outils"><li>Power BI</li><li>DAX</li><li>Power Query</li><li>Excel</li></ul>
+            <div class="project-actions">
+              <a class="btn btn-primary btn-sm" href="https://betsaleel10-cmyk.github.io/banque-awale-powerbi/" target="_blank" rel="noopener">Voir la démo<span class="visually-hidden"> Banque Awalé (nouvel onglet)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/betsaleel10-cmyk/banque-awale-powerbi" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Voir le code<span class="visually-hidden"> Banque Awalé (nouvel onglet)</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3.2 TelcoCI HSE -->
+        <article class="featured featured-alt reveal" id="projet-telcoci">
+          <figure class="featured-media">
+            <img src="assets/projets/telcoci-hse-dashboard.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Page d'analyse « Bilan sécurité » TelcoCI : couverture des données, indicateurs de conformité et tendance hebdomadaire.">
+          </figure>
+          <div class="featured-body">
+            <p class="kicker">HSE télécom · Excel · <span class="tag-real">Cas réel</span></p>
+            <h3 class="project-title">TelcoCI : suivi HSE des sous-traitants</h3>
+            <dl class="case">
+              <div><dt>Problème</dt><dd>Un opérateur télécom à Abidjan doit piloter la sécurité routière et le travail en hauteur de ses sous-traitants, à partir d'un classeur Excel peu fiable.</dd></div>
+              <div><dt>Ce que j'ai fait</dt><dd>J'ai audité le classeur existant : 13 non-conformités relevées, dont 3 erreurs de formule corrigées. J'ai construit les tableaux de bord sécurité routière et travail en hauteur pour 10 sous-traitants, puis rédigé des recommandations priorisées pour la direction.</dd></div>
+            </dl>
+            <ul class="metrics metrics-list" aria-label="Résultats clés">
+              <li><strong class="num">3 sur 9</strong><span>fournisseurs sans formation secours en hauteur</span></li>
+              <li><strong class="num">57,8 % et 58,5 %</strong><span>des trajets de deux fournisseurs dépassent 200 km (risque de fatigue)</span></li>
+              <li><strong class="num">13 sur 22</strong><span>semaines couvertes : le reporting s'est arrêté après le 31 août</span></li>
+            </ul>
+            <p class="data-note">Réalisé pour un opérateur télécom. Cas réel, anonymisé (client « TelcoCI », sous-traitants « Fournisseur A à R »). Classeur de plus de 21 000 formules et 24 graphiques.</p>
+            <ul class="badges" aria-label="Outils"><li>Excel</li></ul>
+            <div class="project-actions">
+              <a class="btn btn-primary btn-sm" href="https://betsaleel10-cmyk.github.io/telcoci-hse-excel/dashboard-analyse.html" target="_blank" rel="noopener">Voir la démo<span class="visually-hidden"> TelcoCI (nouvel onglet)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+              <a class="btn btn-secondary btn-sm" href="https://drive.google.com/file/d/1dr45jMlp1Ec0xYluenoLhXBwPS6SzJoY/view" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Ouvrir le classeur<span class="visually-hidden"> TelcoCI (nouvel onglet)</span></a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/betsaleel10-cmyk/telcoci-hse-excel" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Voir le code<span class="visually-hidden"> TelcoCI (nouvel onglet)</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Autres projets -->
+    <section class="section section-tint" id="autres-projets" aria-labelledby="autres-titre">
+      <div class="container">
+        <p class="eyebrow">Autres projets</p>
+        <h2 id="autres-titre" class="section-title">Cinq analyses, cinq secteurs</h2>
+
+        <div class="filters" role="group" aria-label="Filtrer les projets par outil">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Tous</button>
+          <button type="button" class="filter" data-filter="sql" aria-pressed="false">SQL</button>
+          <button type="button" class="filter" data-filter="powerbi" aria-pressed="false">Power BI</button>
+          <button type="button" class="filter" data-filter="python" aria-pressed="false">Python</button>
+          <button type="button" class="filter" data-filter="r" aria-pressed="false">R</button>
+          <button type="button" class="filter" data-filter="excel" aria-pressed="false">Excel</button>
+        </div>
+        <p class="filter-status visually-hidden" role="status" aria-live="polite"></p>
+        <p class="filter-empty" hidden></p>
+
+        <div class="card-grid">
+          <!-- 3.3 CocoaCorp -->
+          <article class="card reveal" data-tools="sql python" id="projet-cocoacorp">
+            <div class="card-media card-code">
+              <p class="code-label">08_depassement_budgetaire_par_categorie.sql</p>
+<pre tabindex="0" aria-label="Extrait de requête SQL : dépassement budgétaire par catégorie"><code><span class="c">-- Q8. Dépassement budgétaire (Actual vs Budget)</span>
+<span class="k">SELECT</span>
+    s.SiteName,
+    f.CostCategory,
+    <span class="f">ROUND</span>(<span class="f">SUM</span>(f.Actual_USD) - <span class="f">SUM</span>(f.Budget_USD), 0)
+        <span class="k">AS</span> Variance_USD,
+    <span class="f">ROUND</span>((<span class="f">SUM</span>(f.Actual_USD) - <span class="f">SUM</span>(f.Budget_USD))
+        * 100.0 / <span class="f">SUM</span>(f.Budget_USD), 1) <span class="k">AS</span> Variance_pct
+<span class="k">FROM</span> fact_financials f
+<span class="k">JOIN</span> dim_sites s <span class="k">ON</span> s.SiteID = f.SiteID
+<span class="k">WHERE</span> f.Actual_USD <span class="k">IS NOT NULL</span>
+<span class="k">GROUP BY</span> s.SiteID, s.SiteName, f.CostCategory
+<span class="k">ORDER BY</span> Variance_pct <span class="k">DESC</span>;</code></pre>
+            </div>
+            <div class="card-body">
+              <p class="kicker">Finance · SQL</p>
+              <h3 class="card-title">CocoaCorp Africa : rentabilité de 5 sites</h3>
+              <p class="card-problem">Une division cacao veut comprendre la rentabilité de ses 5 sites africains pendant la crise du cours du cacao.</p>
+              <p class="key-result">Le coût de la fève a plus que doublé en 2024 (~3 300 → 7 600–7 800 $/t), mais la marge EBIT n'a reculé que modérément (ex. Abidjan : 10,26 % → 8,70 %).</p>
+              <details class="card-details">
+                <summary>Ce que j'ai fait</summary>
+                <p>J'ai conçu un modèle en étoile de 9 tables, résolu 15 questions business en SQL et créé 3 vues enrichies : écart budget/réalisé, utilisation de la capacité, segmentation EBIT.</p>
+              </details>
+              <p class="data-note">Entreprise fictive, données synthétiques, FY2023–FY2026.</p>
+              <ul class="badges" aria-label="Outils"><li>SQL (SQLite)</li><li>Python</li></ul>
+              <div class="project-actions">
+                <a class="btn btn-secondary btn-sm" href="https://github.com/betsaleel10-cmyk/cocoacorp-finance-sql" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Voir le code<span class="visually-hidden"> CocoaCorp (nouvel onglet)</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3.4 AfriMarket -->
+          <article class="card reveal" data-tools="python" id="projet-afrimarket">
+            <div class="card-media">
+              <img src="assets/projets/afrimarket-pareto.webp" width="1200" height="767" loading="lazy" decoding="async" alt="Courbe de Pareto AfriMarket : 31,5 % des clients génèrent 80 % du chiffre d'affaires.">
+            </div>
+            <div class="card-body">
+              <p class="kicker">E-commerce · Python</p>
+              <h3 class="card-title">AfriMarket : où se gagne et se perd le CA</h3>
+              <p class="card-problem">Un e-commerce panafricain veut savoir où se trouvent sa croissance et ses pertes.</p>
+              <p class="key-result">31,5 % des clients génèrent 80 % du CA. L'électronique fait 73 % du CA, mais avec un taux de retour deux fois supérieur à la moyenne.</p>
+              <details class="card-details">
+                <summary>Ce que j'ai fait</summary>
+                <p>J'ai audité et nettoyé 10 100 commandes (9 390 exploitables), analysé les ventes par catégorie, ville, canal marketing et client, puis construit un dashboard Streamlit. J'ai aussi repéré une anomalie d'annulation à Douala (12,9 %).</p>
+              </details>
+              <p class="data-note">Entreprise fictive, données synthétiques.</p>
+              <ul class="badges" aria-label="Outils"><li>Python</li><li>pandas</li><li>Streamlit</li></ul>
+              <div class="project-actions">
+                <a class="btn btn-primary btn-sm" href="https://projet-analyse-commerciale.streamlit.app/" target="_blank" rel="noopener">Voir la démo<span class="visually-hidden"> AfriMarket (nouvel onglet)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/betsaleel10-cmyk/afrimarket-ecommerce-python" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Voir le code<span class="visually-hidden"> AfriMarket (nouvel onglet)</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3.5 Santé Cameroun -->
+          <article class="card reveal" data-tools="r" id="projet-sante">
+            <div class="card-media">
+              <img src="assets/projets/sante-cameroun-vue-ensemble.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Dashboard Shiny Santé Cameroun : consultations, coût moyen, évolution mensuelle, consultations par région et pathologies.">
+            </div>
+            <div class="card-body">
+              <p class="kicker">Santé publique · R</p>
+              <h3 class="card-title">Santé Cameroun : données de consultation</h3>
+              <p class="card-problem">Un programme de santé publique doit exploiter des données de consultation « sales » issues de plusieurs centres.</p>
+              <p class="key-result">Un pipeline R complet et traçable : de 10 300 à 9 565 lignes fiables, 10 questions métier et un dashboard Shiny en ligne.</p>
+              <details class="card-details">
+                <summary>Ce que j'ai fait</summary>
+                <p>J'ai écrit un pipeline de nettoyage traçable, répondu à 10 questions métier, rédigé un rapport de recommandations et publié un dashboard Shiny.</p>
+              </details>
+              <p class="data-note">Données simulées (aucun patient réel).</p>
+              <ul class="badges" aria-label="Outils"><li>R</li><li>tidyverse</li><li>Shiny</li><li>plotly</li></ul>
+              <div class="project-actions">
+                <a class="btn btn-primary btn-sm" href="https://lath.shinyapps.io/sante-cameroun-dashboard/" target="_blank" rel="noopener">Voir la démo<span class="visually-hidden"> Santé Cameroun (nouvel onglet)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/betsaleel10-cmyk/sante-cameroun-shiny" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Voir le code<span class="visually-hidden"> Santé Cameroun (nouvel onglet)</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3.6 DataLendo -->
+          <article class="card reveal" data-tools="sql" id="projet-datalendo">
+            <div class="card-media card-code">
+              <p class="code-label">02_reponses_15_questions.sql · Q3</p>
+<pre tabindex="0" aria-label="Extrait de requête SQL : taux de turnover par département"><code><span class="c">-- Q3. Turnover par département</span>
+<span class="k">SELECT</span>
+    d.nom_departement,
+    <span class="f">COUNT</span>(<span class="k">DISTINCT</span> e.id_employe) <span class="k">AS</span> effectif_total,
+    <span class="f">ROUND</span>(100.0 * <span class="f">COUNT</span>(<span class="k">DISTINCT CASE</span>
+        <span class="k">WHEN</span> e.date_depart <span class="k">IS NOT NULL</span>
+        <span class="k">THEN</span> e.id_employe <span class="k">END</span>)
+      / <span class="f">COUNT</span>(<span class="k">DISTINCT</span> e.id_employe), 1)
+        <span class="k">AS</span> taux_turnover_pct
+<span class="k">FROM</span> employes e
+<span class="k">JOIN</span> departements d
+  <span class="k">ON</span> d.id_departement = e.departement_id
+<span class="k">GROUP BY</span> d.nom_departement
+<span class="k">ORDER BY</span> taux_turnover_pct <span class="k">DESC</span>;</code></pre>
+            </div>
+            <div class="card-body">
+              <p class="kicker">Ressources humaines · SQL</p>
+              <h3 class="card-title">DataLendo : effectifs, performance, turnover</h3>
+              <p class="card-problem">Un service RH veut comprendre ses effectifs, sa performance et son turnover.</p>
+              <p class="key-result">La Direction Générale a le turnover le plus élevé (17,7 %).</p>
+              <details class="card-details">
+                <summary>Ce que j'ai fait</summary>
+                <p>J'ai écrit 15 requêtes SQL sur 1 500 employés, 18 000 évaluations et 200 départs, documenté mes hypothèses méthodologiques et segmenté la performance par NTILE.</p>
+              </details>
+              <p class="data-note">Entreprise fictive, données synthétiques.</p>
+              <ul class="badges" aria-label="Outils"><li>SQL (SQLite)</li></ul>
+              <div class="project-actions">
+                <a class="btn btn-secondary btn-sm" href="https://github.com/betsaleel10-cmyk/datalendo-rh-sql" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Voir le code<span class="visually-hidden"> DataLendo (nouvel onglet)</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3.7 AfriMines -->
+          <article class="card reveal" data-tools="python" id="projet-afrimines">
+            <div class="card-media">
+              <img src="assets/projets/afrimines-cout-transport.webp" width="1200" height="652" loading="lazy" decoding="async" alt="Graphique AfriMines : coût de transport moyen par mode, le camion étant le plus coûteux devant le rail, le navire et la barge fluviale.">
+            </div>
+            <div class="card-body">
+              <p class="kicker">Industrie minière · Python</p>
+              <h3 class="card-title">AfriMines : profit et risques des opérations</h3>
+              <p class="card-problem">Un groupe minier veut savoir quels minerais, sites et modes de transport portent son profit et ses risques.</p>
+              <p class="key-result">Le cuivre porte plus de 85 % du profit (risque de concentration). Le camion est le transport le plus coûteux, le plus émetteur de CO₂ et le plus accidentogène.</p>
+              <details class="card-details">
+                <summary>Ce que j'ai fait</summary>
+                <p>J'ai audité et nettoyé 10 100 expéditions, mené une analyse en 9 volets (minerai, site, logistique, ESG/HSE, risque de prix) et construit un dashboard Streamlit.</p>
+              </details>
+              <p class="data-note">Entreprise fictive, données synthétiques.</p>
+              <ul class="badges" aria-label="Outils"><li>Python</li><li>pandas</li><li>Streamlit</li></ul>
+              <div class="project-actions">
+                <a class="btn btn-primary btn-sm" href="https://afriminespython.streamlit.app/" target="_blank" rel="noopener">Voir la démo<span class="visually-hidden"> AfriMines (nouvel onglet)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/betsaleel10-cmyk/afrimines-mining-python" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Voir le code<span class="visually-hidden"> AfriMines (nouvel onglet)</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="demo-note">Les démos Streamlit et Shiny se mettent en veille quand personne ne les consulte : le premier chargement peut alors prendre un moment.</p>
+      </div>
+    </section>
+
+    <!-- 6. Méthode -->
+    <section class="section" id="methode" aria-labelledby="methode-titre">
+      <div class="container">
+        <p class="eyebrow">Comment je travaille</p>
+        <h2 id="methode-titre" class="section-title">Quatre étapes, toujours dans le même ordre</h2>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">01</span>
+            <h3>Comprendre la question business</h3>
+            <p>Avant d'ouvrir les données, je formule la décision à prendre.</p>
+            <p class="step-example"><span>Exemple</span> AfriMines : quels minerais, sites et modes de transport portent le profit et les risques ? <a href="#projet-afrimines">Voir le projet AfriMines</a></p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">02</span>
+            <h3>Auditer et nettoyer les données</h3>
+            <p>Je vérifie la source avant de lui faire confiance, et je documente chaque correction.</p>
+            <p class="step-example"><span>Exemple</span> TelcoCI : 13 non-conformités relevées dans le classeur, dont 3 erreurs de formule corrigées. <a href="#projet-telcoci">Voir le projet TelcoCI</a></p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">03</span>
+            <h3>Analyser et visualiser</h3>
+            <p>Je construis des indicateurs qu'une direction lit en quelques secondes.</p>
+            <p class="step-example"><span>Exemple</span> Banque Awalé : 51 mesures DAX, segmentation RFM et page de détail par agence. <a href="#projet-banque-awale">Voir le projet Banque Awalé</a></p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">04</span>
+            <h3>Recommander et suivre</h3>
+            <p>Je termine par des actions priorisées et un outil pour suivre leur effet.</p>
+            <p class="step-example"><span>Exemple</span> TelcoCI : recommandations priorisées pour la direction, à partir d'un reporting arrêté après le 31 août. <a href="#projet-telcoci">Voir le projet TelcoCI</a></p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 7. Compétences -->
+    <section class="section section-tint" id="competences" aria-labelledby="competences-titre">
+      <div class="container">
+        <p class="eyebrow">Compétences</p>
+        <h2 id="competences-titre" class="section-title">Ce que je sais faire, et où le vérifier</h2>
+        <div class="skills">
+          <section class="skill reveal" aria-labelledby="sk-sql">
+            <h3 id="sk-sql">SQL <span>SQLite</span></h3>
+            <ul>
+              <li><span>Modèle en étoile de 9 tables et jointures</span><a href="#projet-cocoacorp">CocoaCorp</a></li>
+              <li><span>Vues enrichies : écart budget/réalisé, segmentation EBIT</span><a href="#projet-cocoacorp">CocoaCorp</a></li>
+              <li><span>Fonctions de fenêtre (NTILE) pour segmenter la performance</span><a href="#projet-datalendo">DataLendo</a></li>
+              <li><span>Hypothèses méthodologiques documentées</span><a href="#projet-datalendo">DataLendo</a></li>
+            </ul>
+          </section>
+          <section class="skill reveal" aria-labelledby="sk-pbi">
+            <h3 id="sk-pbi">Power BI <span>DAX, Power Query</span></h3>
+            <ul>
+              <li><span>DAX : calculs N vs N-1 et cumul annuel</span><a href="#projet-banque-awale">Banque Awalé</a></li>
+              <li><span>Modélisation en étoile (34 relations)</span><a href="#projet-banque-awale">Banque Awalé</a></li>
+              <li><span>Segmentation RFM des clients</span><a href="#projet-banque-awale">Banque Awalé</a></li>
+              <li><span>Drill-through : page de détail par agence</span><a href="#projet-banque-awale">Banque Awalé</a></li>
+            </ul>
+          </section>
+          <section class="skill reveal" aria-labelledby="sk-py">
+            <h3 id="sk-py">Python <span>pandas, Jupyter, Streamlit</span></h3>
+            <ul>
+              <li><span>Audit et nettoyage : 10 100 commandes, 9 390 exploitables</span><a href="#projet-afrimarket">AfriMarket</a></li>
+              <li><span>Analyse de concentration (Pareto)</span><a href="#projet-afrimarket">AfriMarket</a></li>
+              <li><span>Analyse en 9 volets, dont ESG/HSE et risque de prix</span><a href="#projet-afrimines">AfriMines</a></li>
+              <li><span>Dashboards Streamlit publiés en ligne</span><a href="#projet-afrimines">AfriMines</a></li>
+            </ul>
+          </section>
+          <section class="skill reveal" aria-labelledby="sk-r">
+            <h3 id="sk-r">R <span>tidyverse, Shiny</span></h3>
+            <ul>
+              <li><span>Pipeline de nettoyage traçable (10 300 → 9 565 lignes)</span><a href="#projet-sante">Santé Cameroun</a></li>
+              <li><span>Dashboard Shiny interactif avec plotly</span><a href="#projet-sante">Santé Cameroun</a></li>
+              <li><span>Rapport de recommandations</span><a href="#projet-sante">Santé Cameroun</a></li>
+            </ul>
+          </section>
+          <section class="skill reveal" aria-labelledby="sk-xl">
+            <h3 id="sk-xl">Excel <span>formules avancées, tableaux de bord</span></h3>
+            <ul>
+              <li><span>Audit d'un classeur et correction de formules</span><a href="#projet-telcoci">TelcoCI</a></li>
+              <li><span>Tableaux de bord : plus de 21 000 formules, 24 graphiques</span><a href="#projet-telcoci">TelcoCI</a></li>
+            </ul>
+          </section>
+          <section class="skill reveal" aria-labelledby="sk-git">
+            <h3 id="sk-git">Git <span>GitHub</span></h3>
+            <ul>
+              <li><span>7 projets versionnés et documentés</span><a href="https://github.com/betsaleel10-cmyk" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (nouvel onglet)</span></a></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. À propos -->
+    <section class="section" id="a-propos" aria-labelledby="apropos-titre">
+      <div class="container narrow">
+        <p class="eyebrow">À propos</p>
+        <h2 id="apropos-titre" class="section-title">Le terrain d'abord, les chiffres ensuite</h2>
+        <div class="prose">
+          <p>Mon profil est technico-commercial. Je comprends les besoins des clients et du terrain, et je les traduis en chiffres, en tableaux de bord et en recommandations. J'ai publié sept projets dans des secteurs variés : banque, finance, e-commerce, santé publique, ressources humaines, industrie minière et HSE télécom. Dans chacun, je pars d'une question métier, je vérifie les données avant de les analyser, et je termine par une recommandation qu'une direction peut appliquer.</p>
+          <p class="ai-note">J'utilise des assistants IA (Claude) dans mon travail pour accélérer le code, la mise en forme et la documentation. Les questions business, les choix d'analyse, la vérification des résultats et les recommandations sont les miens.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Me contacter<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Contact -->
+    <section class="section contact" id="contact" aria-labelledby="contact-titre">
+      <div class="container narrow">
+        <h2 id="contact-titre" class="contact-title">Un poste dans la data ou la vente technique ? <span class="nowrap">Parlons-en.</span></h2>
+        <p class="contact-lead">Disponible pour un CDI ou une mission freelance, à Abidjan ou en télétravail. Je réponds sous 24 h ouvrées.</p>
+
+        <div class="contact-cards">
+          <div class="contact-card">
+            <p class="contact-label">Téléphone</p>
+            <p class="contact-value num" id="valeur-tel">+225 07 08 17 17 76</p>
+            <div class="contact-actions">
+              <a class="btn btn-primary btn-sm" href="tel:+2250708171776"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Appeler</a>
+              <button class="btn btn-secondary btn-sm copy-btn" type="button" data-copy="+225 07 08 17 17 76" aria-label="Copier le numéro de téléphone"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span class="copy-label" aria-hidden="true">Copier</span></button>
+            </div>
+          </div>
+          <div class="contact-card">
+            <p class="contact-label">E-mail</p>
+            <p class="contact-value" id="valeur-mail">betsaleel10@gmail.com</p>
+            <div class="contact-actions">
+              <a class="btn btn-primary btn-sm" href="mailto:betsaleel10@gmail.com?subject=Opportunit%C3%A9%20professionnelle"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Écrire un e-mail</a>
+              <button class="btn btn-secondary btn-sm copy-btn" type="button" data-copy="betsaleel10@gmail.com" aria-label="Copier l'adresse e-mail"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span class="copy-label" aria-hidden="true">Copier</span></button>
+            </div>
+          </div>
+        </div>
+        <p class="copy-status visually-hidden" role="status" aria-live="polite"></p>
+
+        <ul class="contact-links">
+          <li><a href="https://www.linkedin.com/in/gnagne-anselme-boris-lath-366a17108/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn<span class="visually-hidden"> (nouvel onglet)</span></a></li>
+          <li><a href="https://github.com/betsaleel10-cmyk" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub<span class="visually-hidden"> (nouvel onglet)</span></a></li>
+          <!-- CV : déposez assets/cv-boris-lath.pdf puis retirez l'attribut hidden (voir README) -->
+          <li hidden data-cv><a href="assets/cv-boris-lath.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Télécharger mon CV</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Pied de page -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year>2026</span> Boris LATH · <a href="https://github.com/betsaleel10-cmyk" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (nouvel onglet)</span></a></p>
+      <p>Données des projets fictives, simulées ou anonymisées.</p>
+    </div>
+  </footer>
+
+  <!-- Barre de contact mobile -->
+  <nav class="mobile-bar" aria-label="Contact rapide">
+    <a class="btn btn-primary" href="tel:+2250708171776"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Appeler</a>
+    <a class="btn btn-secondary" href="mailto:betsaleel10@gmail.com?subject=Opportunit%C3%A9%20professionnelle"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>E-mail</a>
+  </nav>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
