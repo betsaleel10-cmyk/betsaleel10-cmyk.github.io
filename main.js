@@ -155,6 +155,67 @@
     reveals.forEach(function (el) { io.observe(el); });
   }
 
+  /* ---------- En-tête : bord visible seulement quand le contenu passe dessous ---------- */
+  var header = document.querySelector('.site-header');
+  if (header) {
+    var onScroll = function () { header.classList.toggle('is-scrolled', window.scrollY > 4); };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+  }
+
+  if ('IntersectionObserver' in window) {
+    /* ---------- Navigation : indiquer la section en cours ---------- */
+    var navLinks = document.querySelectorAll('.site-nav ul a[href^="#"]');
+    var sectionsFor = {
+      projets: 'projets', 'autres-projets': 'projets', methode: 'projets',
+      competences: 'competences', 'a-propos': 'a-propos', contact: 'contact'
+    };
+    var setCurrent = function (id) {
+      navLinks.forEach(function (a) {
+        if (id && a.getAttribute('href') === '#' + id) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
+    };
+    var navObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) setCurrent(sectionsFor[entry.target.id]);
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    Object.keys(sectionsFor).forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) navObserver.observe(el);
+    });
+    var hero = document.querySelector('.hero');
+    if (hero) {
+      new IntersectionObserver(function (entries) {
+        if (entries[0].isIntersecting) setCurrent(null);
+      }, { rootMargin: '-45% 0px -50% 0px' }).observe(hero);
+    }
+
+    /* ---------- Illustration du hero : en pause quand elle n'est plus à l'écran ---------- */
+    var viz = document.querySelector('.hero-viz');
+    if (viz) {
+      new IntersectionObserver(function (entries) {
+        viz.classList.toggle('is-paused', !entries[0].isIntersecting);
+      }).observe(viz);
+    }
+
+    /* ---------- Barre mobile : seulement quand les boutons du haut ne sont plus visibles ---------- */
+    var bar = document.querySelector('.mobile-bar');
+    var heroActions = document.querySelector('.hero .hero-actions');
+    if (bar && heroActions) {
+      bar.classList.add('is-hidden');
+      new IntersectionObserver(function (entries) {
+        var visible = entries[0].isIntersecting;
+        bar.classList.toggle('is-hidden', visible);
+        bar.setAttribute('aria-hidden', String(visible));
+        bar.querySelectorAll('a').forEach(function (a) {
+          if (visible) a.setAttribute('tabindex', '-1'); else a.removeAttribute('tabindex');
+        });
+      }).observe(heroActions);
+    }
+  }
+
   /* ---------- Année du pied de page ---------- */
   var year = document.querySelector('[data-year]');
   if (year) year.textContent = String(new Date().getFullYear());

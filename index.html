@@ -93,6 +93,7 @@
     <!-- 2. Hero -->
     <section class="hero" aria-labelledby="hero-titre">
       <div class="container hero-inner">
+        <div class="hero-text">
         <div class="hero-top">
           <img class="hero-photo" src="assets/photo-profil-240.webp" srcset="assets/photo-profil-240.webp 240w, assets/photo-profil.webp 400w" sizes="120px" width="120" height="120" alt="Portrait de Boris LATH" fetchpriority="high">
           <p class="status"><span class="status-dot" aria-hidden="true"></span>Disponible · Abidjan / télétravail</p>
@@ -108,6 +109,43 @@
         <ul class="tool-row" aria-label="Outils principaux">
           <li>SQL</li><li>Power BI</li><li>Python</li><li>R</li><li>Excel</li>
         </ul>
+        </div>
+
+        <!-- Illustration animée (décorative, sans chiffres) : la donnée passe de SQL au tableau de bord -->
+        <div class="hero-viz" aria-hidden="true">
+          <svg viewBox="0 0 440 330" focusable="false">
+            <rect class="v-card" x="1" y="1" width="438" height="328" rx="16"/>
+            <circle class="v-dot" cx="22" cy="21" r="4"/><circle class="v-dot" cx="36" cy="21" r="4"/><circle class="v-dot" cx="50" cy="21" r="4"/>
+            <g class="v-steps">
+              <line class="v-link" x1="250" y1="21" x2="352" y2="21"/>
+              <g class="v-step" style="--i:0"><rect x="196" y="10" width="46" height="22" rx="11"/><text x="219" y="25">SQL</text></g>
+              <g class="v-step" style="--i:1"><rect x="256" y="10" width="62" height="22" rx="11"/><text x="287" y="25">Python</text></g>
+              <g class="v-step" style="--i:2"><rect x="332" y="10" width="88" height="22" rx="11"/><text x="376" y="25">Power BI</text></g>
+            </g>
+            <line class="v-sep" x1="1" y1="42" x2="439" y2="42"/>
+
+            <g class="v-kpi" style="--i:0"><rect class="v-tile" x="20" y="58" width="125" height="54" rx="10"/><rect class="v-skel" x="34" y="72" width="46" height="6" rx="3"/><rect class="v-val" x="34" y="86" width="58" height="12" rx="4"/><polyline class="v-spark" points="102,96 110,90 118,93 126,82 134,78"/></g>
+            <g class="v-kpi" style="--i:1"><rect class="v-tile" x="157" y="58" width="125" height="54" rx="10"/><rect class="v-skel" x="171" y="72" width="40" height="6" rx="3"/><rect class="v-val" x="171" y="86" width="50" height="12" rx="4"/><polyline class="v-spark" points="239,90 247,94 255,86 263,88 271,79"/></g>
+            <g class="v-kpi" style="--i:2"><rect class="v-tile" x="294" y="58" width="125" height="54" rx="10"/><rect class="v-skel" x="308" y="72" width="52" height="6" rx="3"/><rect class="v-val" x="308" y="86" width="44" height="12" rx="4"/><polyline class="v-spark" points="376,95 384,92 392,94 400,84 408,80"/></g>
+
+            <rect class="v-tile" x="20" y="128" width="282" height="182" rx="10"/>
+            <line class="v-grid" x1="34" y1="170" x2="288" y2="170"/><line class="v-grid" x1="34" y1="210" x2="288" y2="210"/><line class="v-grid" x1="34" y1="250" x2="288" y2="250"/>
+            <path class="v-area" d="M36 262 L67 250 L98 256 L129 228 L160 236 L191 204 L222 212 L253 180 L284 164 L284 294 L36 294 Z"/>
+            <path class="v-line" pathLength="1" d="M36 262 L67 250 L98 256 L129 228 L160 236 L191 204 L222 212 L253 180 L284 164"/>
+            <line class="v-scan" x1="0" y1="140" x2="0" y2="294"/>
+            <circle class="v-pulse" cx="284" cy="164" r="6"/>
+            <circle class="v-end" cx="284" cy="164" r="5"/>
+
+            <rect class="v-tile" x="314" y="128" width="105" height="182" rx="10"/>
+            <g class="v-bars">
+              <rect class="v-bar" style="--i:0" x="326" y="234" width="12" height="60" rx="3"/>
+              <rect class="v-bar" style="--i:1" x="344" y="204" width="12" height="90" rx="3"/>
+              <rect class="v-bar" style="--i:2" x="362" y="246" width="12" height="48" rx="3"/>
+              <rect class="v-bar" style="--i:3" x="380" y="184" width="12" height="110" rx="3"/>
+              <rect class="v-bar v-bar-hi" style="--i:4" x="398" y="164" width="12" height="130" rx="3"/>
+            </g>
+          </svg>
+        </div>
       </div>
     </section>
 
@@ -328,7 +366,7 @@
               <p class="kicker">Industrie minière · Python</p>
               <h3 class="card-title">AfriMines : profit et risques des opérations</h3>
               <p class="card-problem">Un groupe minier veut savoir quels minerais, sites et modes de transport portent son profit et ses risques.</p>
-              <p class="key-result">Le cuivre porte plus de 85 % du profit (risque de concentration). Le camion est le transport le plus coûteux, le plus émetteur de CO₂ et le plus accidentogène.</p>
+              <p class="key-result">Le cuivre porte plus de 85 % du profit (risque de concentration). Le camion est le transport le plus coûteux et le plus émetteur de CO₂.</p>
               <details class="card-details">
                 <summary>Ce que j'ai fait</summary>
                 <p>J'ai audité et nettoyé 10 100 expéditions, mené une analyse en 9 volets (minerai, site, logistique, ESG/HSE, risque de prix) et construit un dashboard Streamlit.</p>
@@ -456,7 +494,7 @@
     <!-- 9. Contact -->
     <section class="section contact" id="contact" aria-labelledby="contact-titre">
       <div class="container narrow">
-        <h2 id="contact-titre" class="contact-title">Un poste dans la data ou la vente technique ? <span class="nowrap">Parlons-en.</span></h2>
+        <h2 id="contact-titre" class="contact-title">Un projet dans la data ou la vente technique ? <span class="nowrap">Parlons-en.</span></h2>
         <p class="contact-lead">Disponible pour un CDI ou une mission freelance, à Abidjan ou en télétravail. Je réponds sous 24 h ouvrées.</p>
 
         <div class="contact-cards">
