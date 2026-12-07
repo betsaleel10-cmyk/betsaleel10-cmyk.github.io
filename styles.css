@@ -172,6 +172,27 @@ html:not(.js) .site-header { border-bottom-color: var(--border); }
 
 .menu-toggle { display: none; }
 
+/* Sélecteur de langue FR | EN : à droite de la navigation (bureau), à gauche du menu (mobile) */
+.header-inner { justify-content: flex-start; }
+.brand { margin-right: auto; }
+.site-nav { order: 2; }
+.lang-switch {
+  order: 3; display: inline-flex; flex-shrink: 0; gap: 2px; padding: 3px;
+  border: 1px solid var(--border); border-radius: 999px;
+  font-size: .8125rem; font-weight: 600; letter-spacing: .02em;
+}
+.lang-switch > a, .lang-switch > span {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 40px; height: 34px; padding: 0 10px; border-radius: 999px;
+  color: var(--text-muted); text-decoration: none;
+  transition: background-color .15s ease, color .15s ease, transform .1s ease-out;
+}
+.lang-switch > a:hover { color: var(--accent); background: var(--accent-soft); }
+.lang-switch > a:active { transform: scale(.97); }
+.lang-switch .lang-current { background: var(--accent); color: var(--on-accent); }
+.menu-toggle { order: 4; }
+@media (prefers-reduced-motion: reduce) { .lang-switch > a:active { transform: none; } }
+
 @media (min-width: 900px) {
   .brand-tag { display: none; }
 }

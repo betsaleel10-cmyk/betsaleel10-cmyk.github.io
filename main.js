@@ -3,6 +3,32 @@
 (function () {
   'use strict';
 
+  /* ---------- Textes selon la langue de la page (fr / en) ---------- */
+  var EN = document.documentElement.lang === 'en';
+  var T = EN ? {
+    menuOpen: 'Open menu', menuClose: 'Close menu',
+    one: ' project shown', many: ' projects shown',
+    featured: function (f) { return 'The ' + f.tool + ' project is featured above: <a href="' + f.href + '">see ' + f.name + '</a>.'; },
+    copy: 'Copy', copied: 'Copied', copiedTo: 'Copied to clipboard: ',
+    selected: 'Selected: press Ctrl+C',
+    copyFail: 'Automatic copy failed. The text is selected: copy it with Ctrl+C or Cmd+C.'
+  } : {
+    menuOpen: 'Ouvrir le menu', menuClose: 'Fermer le menu',
+    one: ' projet affiché', many: ' projets affichés',
+    featured: function (f) { return 'Le projet ' + f.tool + ' est présenté en grand format plus haut : <a href="' + f.href + '">voir ' + f.name + '</a>.'; },
+    copy: 'Copier', copied: 'Copié', copiedTo: 'Copié dans le presse-papiers : ',
+    selected: 'Sélectionné : faites Ctrl+C',
+    copyFail: 'Copie automatique impossible. Le texte est sélectionné, copiez-le avec Ctrl+C ou Cmd+C.'
+  };
+
+  /* ---------- Changer de langue en restant dans la même section ---------- */
+  var langLink = document.querySelector('.lang-switch a');
+  if (langLink) {
+    langLink.addEventListener('click', function () {
+      if (window.location.hash) langLink.setAttribute('href', langLink.getAttribute('href').split('#')[0] + window.location.hash);
+    });
+  }
+
   /* ---------- Menu mobile ---------- */
   var toggle = document.querySelector('.menu-toggle');
   var nav = document.getElementById('nav-principale');
@@ -11,7 +37,7 @@
     var setOpen = function (open) {
       toggle.setAttribute('aria-expanded', String(open));
       nav.classList.toggle('is-open', open);
-      if (label) label.textContent = open ? 'Fermer le menu' : 'Ouvrir le menu';
+      if (label) label.textContent = open ? T.menuClose : T.menuOpen;
     };
     toggle.addEventListener('click', function () {
       setOpen(toggle.getAttribute('aria-expanded') !== 'true');
@@ -61,8 +87,7 @@
       if (empty) {
         var featured = featuredFor[filter];
         if (shown === 0 && featured) {
-          empty.innerHTML = 'Le projet ' + featured.tool + ' est présenté en grand format plus haut : <a href="' +
-            featured.href + '">voir ' + featured.name + '</a>.';
+          empty.innerHTML = T.featured(featured);
           empty.hidden = false;
         } else {
           empty.hidden = true;
@@ -70,7 +95,7 @@
         }
       }
       if (status) {
-        status.textContent = shown + (shown > 1 ? ' projets affichés' : ' projet affiché');
+        status.textContent = shown + ((EN ? shown !== 1 : shown > 1) ? T.many : T.one);
       }
     });
   });
@@ -105,16 +130,16 @@
   function showResult(btn, ok) {
     var labelEl = btn.querySelector('.copy-label');
     var useEl = btn.querySelector('use');
-    var original = 'Copier';
+    var original = T.copy;
     if (ok) {
-      labelEl.textContent = 'Copié';
+      labelEl.textContent = T.copied;
       if (useEl) useEl.setAttribute('href', '#i-check');
       btn.classList.add('is-copied');
-      if (copyStatus) copyStatus.textContent = 'Copié dans le presse-papiers : ' + btn.getAttribute('data-copy');
+      if (copyStatus) copyStatus.textContent = T.copiedTo + btn.getAttribute('data-copy');
     } else {
       selectValue(btn);
-      labelEl.textContent = 'Sélectionné : faites Ctrl+C';
-      if (copyStatus) copyStatus.textContent = 'Copie automatique impossible. Le texte est sélectionné, copiez-le avec Ctrl+C ou Cmd+C.';
+      labelEl.textContent = T.selected;
+      if (copyStatus) copyStatus.textContent = T.copyFail;
     }
     clearTimeout(btn._t);
     btn._t = setTimeout(function () {

@@ -8,6 +8,7 @@ https://betsaleel10-cmyk.github.io
 | Fichier | Rôle |
 |---|---|
 | `index.html` | Tout le contenu du site (textes, projets, liens) |
+| `en/index.html` | Version anglaise du site (mêmes sections, mêmes identifiants) |
 | `styles.css` | Mise en forme. Les couleurs sont en haut du fichier (`:root` pour le clair, `prefers-color-scheme: dark` pour le sombre) |
 | `main.js` | Menu mobile, filtres des projets, boutons « Copier », apparitions au défilement |
 | `assets/projets/` | Visuels des projets (WebP, 1200 px de large max, < 200 Ko) |
@@ -17,6 +18,8 @@ https://betsaleel10-cmyk.github.io
 ## Modifier un texte
 
 Ouvrez `index.html`, cherchez la phrase (Cmd+F), modifiez-la, enregistrez.
+Le site existe en deux langues : pensez à faire la même modification en anglais dans `en/index.html`.
+Le bouton FR | EN en haut de page passe d'une version à l'autre.
 Chaque section est précédée d'un commentaire numéroté (`<!-- 4. Projets phares -->`, etc.).
 
 Typographie française : entre un nombre et son unité, et avant `:` `?` `%`, le site utilise
